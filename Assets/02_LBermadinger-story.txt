@@ -1,0 +1,9 @@
+Die digitale Welt von Byte Quest wurde beschädigt. Im digitalen Archiv kam es zu einem schwerwiegenden Fehler: Unbekannte Diebe haben wichtige Bytes gestohlen und dadurch zahlreiche Daten zerstört.
+
+Plötzlich öffnen sich drei verschiedene Öffnungen im System. Aus jeder erscheint eine geheimnisvolle Figur, die versucht, weitere Bytes zu stehlen. Die Spieler müssen schnell reagieren und die Figuren treffen, um die verlorenen Bytes zurückzugewinnen.
+
+Doch die Zeit läuft! Innerhalb eines festgelegten Zeitlimits müssen so viele Bytes wie möglich gesammelt werden, um die beschädigten Daten wiederherzustellen.
+
+Sobald die Zeit abgelaufen ist, endet das Spiel. Auf dem Bildschirm erscheint der Restore-Fortschritt, der zeigt, wie viele Daten erfolgreich wiederhergestellt werden konnten.
+
+Wird es gelingen, das digitale Archiv zu retten, bevor alle Daten verloren sind?
